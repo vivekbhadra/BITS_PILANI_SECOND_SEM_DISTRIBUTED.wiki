@@ -55,4 +55,18 @@ ubuntu@ip-172-31-24-111:~$ which nc
 
 Notice, even though the public IPs are from different subnets, their private IPs are all in the same VPC — so they can communicate with each other using private IPs. 
 
-
+## Test Netcat Communication (Basic Test)
+### On Server 2
+```
+ubuntu@ip-172-31-26-202:~$ nc -l -p 5001
+```
+### On the clinet 
+```
+ubuntu@ip-172-31-24-111:~$ echo "hello from CLIENT to SERVER2" | nc  172.31.26.202 5001
+```
+### Check on Server 2
+You have received the message from the Clinet as follows:
+```
+ubuntu@ip-172-31-26-202:~$ nc -l -p 5001
+hello from CLIENT to SERVER2
+```
