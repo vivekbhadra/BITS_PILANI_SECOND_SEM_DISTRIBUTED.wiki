@@ -19,3 +19,11 @@ Note private IPs of SERVER1 and SERVER2 (you’ll use them in configs). If clien
 
 <img width="1568" height="250" alt="image" src="https://github.com/user-attachments/assets/bb2a865d-c72b-4faa-ac82-c583caab17f6" />
 All the three instances have the same key and the same Security Group.  
+
+## Connect via SSH and Install Required Tools
+We'll now connect to each instance and install basic tools (e.g., netcat or Python) for server–client communication.  
+```
+vbhadra@vbhadra-DQ77MK:~$ chmod 400 ~/Downloads/LabAssignment1_Key_Pair.pem
+vbhadra@vbhadra-DQ77MK:~$ ssh -i ~/Downloads/LabAssignment1_Key_Pair.pem ubuntu@18.130.101.24
+ubuntu@ip-172-31-24-111:~$
+```
