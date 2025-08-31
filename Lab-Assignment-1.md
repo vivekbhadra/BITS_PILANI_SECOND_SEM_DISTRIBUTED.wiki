@@ -27,3 +27,12 @@ vbhadra@vbhadra-DQ77MK:~$ chmod 400 ~/Downloads/LabAssignment1_Key_Pair.pem
 vbhadra@vbhadra-DQ77MK:~$ ssh -i ~/Downloads/LabAssignment1_Key_Pair.pem ubuntu@18.130.101.24
 ubuntu@ip-172-31-24-111:~$
 ```
+
+## Install necessary tools on each instances
+```
+ubuntu@ip-172-31-24-111:~$ sudo apt update
+ubuntu@ip-172-31-24-111:~$ sudo apt install netcat-openbsd -y
+ubuntu@ip-172-31-24-111:~$ which nc
+/usr/bin/nc
+```
+
