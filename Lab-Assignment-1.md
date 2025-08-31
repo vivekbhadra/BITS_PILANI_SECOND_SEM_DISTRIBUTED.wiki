@@ -70,3 +70,9 @@ You have received the message from the Clinet as follows:
 ubuntu@ip-172-31-26-202:~$ nc -l -p 5001
 hello from CLIENT to SERVER2
 ```
+Communication between Clinet and the Server 2 successful, hence setup is ready.  
+
+## Roles
+CLIENT — sends file request to SERVER1.  
+SERVER1 — checks local file, forwards request to SERVER2, compares, and replies to CLIENT.  
+SERVER2 — returns file if available.  
