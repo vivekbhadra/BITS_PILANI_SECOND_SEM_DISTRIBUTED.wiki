@@ -35,4 +35,23 @@ ubuntu@ip-172-31-24-111:~$ sudo apt install netcat-openbsd -y
 ubuntu@ip-172-31-24-111:~$ which nc
 /usr/bin/nc
 ```
+## Second Instance 
+```
+vbhadra@vbhadra-DQ77MK:~$ ssh -i ~/Downloads/LabAssignment1_Key_Pair.pem ubuntu@18.130.207.66
+ubuntu@ip-172-31-24-111:~$ sudo apt update
+ubuntu@ip-172-31-24-111:~$ sudo apt install netcat-openbsd -y
+ubuntu@ip-172-31-24-111:~$ which nc
+/usr/bin/nc
+```
+
+## Third Instance 
+```
+vbhadra@vbhadra-DQ77MK:~$ ssh -i ~/Downloads/LabAssignment1_Key_Pair.pem ubuntu@18.171.162.167
+ubuntu@ip-172-31-24-111:~$ sudo apt update
+ubuntu@ip-172-31-24-111:~$ sudo apt install netcat-openbsd -y
+ubuntu@ip-172-31-24-111:~$ which nc
+/usr/bin/nc
+```
+
+
 
