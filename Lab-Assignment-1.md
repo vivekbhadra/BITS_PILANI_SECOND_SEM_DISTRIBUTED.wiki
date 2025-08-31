@@ -17,3 +17,5 @@ Name them: CLIENT, SERVER1, SERVER2.
 Attach the SG and your key pair.  
 Note private IPs of SERVER1 and SERVER2 (you’ll use them in configs). If client is off-AWS, note SERVER1 public DNS.  
 
+<img width="1568" height="250" alt="image" src="https://github.com/user-attachments/assets/bb2a865d-c72b-4faa-ac82-c583caab17f6" />
+All the three instances have the same key and the same Security Group.  
