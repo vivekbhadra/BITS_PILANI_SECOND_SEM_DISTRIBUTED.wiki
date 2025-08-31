@@ -53,5 +53,6 @@ ubuntu@ip-172-31-24-111:~$ which nc
 /usr/bin/nc
 ```
 
+Notice, even though the public IPs are from different subnets, their private IPs are all in the same VPC — so they can communicate with each other using private IPs. 
 
 
