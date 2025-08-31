@@ -76,3 +76,45 @@ Communication between Clinet and the Server 2 successful, hence setup is ready.
 CLIENT — sends file request to SERVER1.  
 SERVER1 — checks local file, forwards request to SERVER2, compares, and replies to CLIENT.  
 SERVER2 — returns file if available.  
+
+## Create Folder/File Structures on both the Servers
+```
+mkdir ~/file_storage
+```
+
+## Create a test file on both servers
+#### On SERVER1
+echo "This is file1 from SERVER1" > ~/file_storage/file1.txt  
+#### On SERVER2
+echo "This is file1 from SERVER2" > ~/file_storage/file1.txt  
+
+## Start SERVER2 listener (port 5002)
+```
+nc -l -p 5002 < ~/file_storage/file1.txt
+```
+
+### Design
+```
+What each node does
+
+CLIENT (client.py)
+Sends GET <pathname> to SERVER1:5001 and prints/saves what it gets back.
+
+SERVER1 (server1.py)
+Listens on 5001 for client requests.
+For each request:
+
+Reads its local copy (if any) from ~/file_storage/<pathname>.
+
+Contacts SERVER2:5002, asks for the same file.
+
+Compares bytes.
+
+Sends to client: one copy (if same or only one exists), two copies (if different), or an error.
+
+SERVER2 (server2.py)
+Listens on 5002, receives GET <pathname>, returns either FOUND <len>\n<bytes…> or NOTFOUND.
+
+All messages are plain TCP with simple headers (no frameworks), so it’s easy to show/grade.
+```
+## Prepare folders (only on the servers)
